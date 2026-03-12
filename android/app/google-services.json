@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "317627374390",
+    "project_id": "examen-recupera-ramon",
+    "storage_bucket": "examen-recupera-ramon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:317627374390:android:67eea97deef514f9997197",
+        "android_client_info": {
+          "package_name": "com.example.examen_recuperaramon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4KQY6_oQMIF2biAdHA-tIIK14NEjeqhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
